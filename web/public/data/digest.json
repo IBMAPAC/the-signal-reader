@@ -1,22 +1,11 @@
 {
-  "generatedAt": "2026-12-16T23:46:02.747Z",
+  "generatedAt": "2026-12-17T04:44:53.810Z",
   "timeBudgetMinutes": {
     "daily": 10,
     "weekly": 45
   },
-  "total": 110,
+  "total": 60,
   "articles": [
-    {
-      "id": "a_b45b7b35",
-      "title": "Critical Fortinet authentication bypass flaw under attack",
-      "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
-      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T18:26:52.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3775
-    },
     {
       "id": "a_3492b86b",
       "title": "Making data security an advantage in the AI era",
@@ -26,7 +15,18 @@
       "category": "AI",
       "publishedDate": "2026-12-16T13:00:00.000Z",
       "sourcePriority": 1,
-      "relevanceScore": 0.3758
+      "relevanceScore": 0.3533
+    },
+    {
+      "id": "a_b1b08e8f",
+      "title": "Japan's Murata eyes AI agents as electronic devices become more complex",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.3517
     },
     {
       "id": "a_2bd820d5",
@@ -37,40 +37,7 @@
       "category": "AI",
       "publishedDate": "2026-12-16T13:30:00.000Z",
       "sourcePriority": 1,
-      "relevanceScore": 0.3675
-    },
-    {
-      "id": "a_9ca6b404",
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T22:21:04.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3667
-    },
-    {
-      "id": "a_a6c3430e",
-      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
-      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T14:31:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3667
-    },
-    {
-      "id": "a_b1b08e8f",
-      "title": "Japan's Murata eyes AI agents as electronic devices become more complex",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.3517
+      "relevanceScore": 0.345
     },
     {
       "id": "a_b3de5f19",
@@ -79,7 +46,7 @@
       "url": "https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.3433
     },
@@ -90,29 +57,7 @@
       "url": "https://asia.nikkei.com/business/finance/japan-s-mufg-smbc-retool-in-indonesia-to-compete-with-state-banks",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.335
-    },
-    {
-      "id": "a_f17254b4",
-      "title": "Singapore's Bridge Data Centres enters Japan amid US chip curbs",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.335
-    },
-    {
-      "id": "a_f1b1ea00",
-      "title": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
@@ -123,7 +68,7 @@
       "url": "https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
@@ -134,42 +79,20 @@
       "url": "https://asia.nikkei.com/business/business-deals/indian-auto-parts-maker-motherson-buys-japanese-philippine-firms",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
     {
-      "id": "a_31ff2696",
-      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T03:50:45.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3217
-    },
-    {
-      "id": "a_86fec223",
-      "title": "Nidec delisting could derail activist lawsuit against Japanese company",
+      "id": "a_f1b1ea00",
+      "title": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company",
+      "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
       "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_bf80d27e",
-      "title": "Japan's young, wealthy shoppers splurge as middle class tightens belts",
-      "summary": "",
-      "url": "https://asia.nikkei.com/economy/japan-s-young-wealthy-shoppers-splurge-as-middle-class-tightens-belts",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
+      "relevanceScore": 0.335
     },
     {
       "id": "a_4d9c8d5",
@@ -178,7 +101,7 @@
       "url": "https://asia.nikkei.com/business/markets/commodities/japan-s-sumitomo-teams-with-uk-fund-on-namibia-copper-mine-project",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -189,7 +112,7 @@
       "url": "https://asia.nikkei.com/business/technology/tech-asia/china-tech-s-rush-for-singaporean-identity-runs-into-reality-check",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -200,7 +123,7 @@
       "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-builds-nearly-4bn-m-a-war-chest-to-chase-rivals-medtronic-j-j",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -211,7 +134,7 @@
       "url": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -222,7 +145,7 @@
       "url": "https://asia.nikkei.com/business/finance/nomura-schroders-among-firms-offering-new-japan-stock-etfs-abroad",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -233,7 +156,7 @@
       "url": "https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -244,7 +167,7 @@
       "url": "https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -255,7 +178,7 @@
       "url": "https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85mn-on-us-ai-power-boom",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -266,73 +189,7 @@
       "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_3efafcfd",
-      "title": "Thailand offers $2,300 incentive to revive pickup truck sales",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/automobiles/thailand-offers-2-300-incentive-to-revive-pickup-truck-sales",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_c257f2c0",
-      "title": "Japan's defense minister admits 'issues' in handling of officer's death",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_25d57a92",
-      "title": "Why higher rates are not luring Japanese money home",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_67df70a9",
-      "title": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/cybersecurity/trend-micro-struggles-to-cash-in-on-blitz-of-japan-cyberattacks",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_bf5da08f",
-      "title": "Korean Air absorbs Asiana to form Asia-Pacific aviation giant",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/business-deals/korean-air-absorbs-asiana-to-form-asia-pacific-aviation-giant",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_b8a72b3f",
-      "title": "Early Anthropic investor bets on Japan as physical AI hub",
-      "summary": "",
-      "url": "https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -343,7 +200,7 @@
       "url": "https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -354,7 +211,7 @@
       "url": "https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -365,7 +222,7 @@
       "url": "https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -376,7 +233,7 @@
       "url": "https://asia.nikkei.com/business/construction/china-s-cement-overcapacity-drives-expansion-from-asia-to-south-america",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -387,7 +244,7 @@
       "url": "https://asia.nikkei.com/business/business-trends/east-timor-offers-blue-ocean-in-southeast-asia-for-japan-companies",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -398,7 +255,7 @@
       "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -409,7 +266,7 @@
       "url": "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -420,7 +277,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-s-takaichi-speaks-with-xi-for-90-seconds-at-g20",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -431,7 +288,7 @@
       "url": "https://asia.nikkei.com/editor-s-picks/interview/malaysia-s-kk-mart-bets-on-midnight-economy-as-it-goes-public",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -442,7 +299,7 @@
       "url": "https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -453,119 +310,86 @@
       "url": "https://asia.nikkei.com/politics/south-korea-can-t-shake-shadow-of-2024-martial-law-decree",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_203bb8db",
-      "title": "Frontier AI agents keep mum about past indiscretions",
-      "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-10T16:35:34.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3042
+      "id": "a_86fec223",
+      "title": "Nidec delisting could derail activist lawsuit against Japanese company",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_64c2de5d",
-      "title": "AJ Bell admits intruder accessed customer account information",
-      "summary": "Another British investment platform falls victim to a security breach in less than a week",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T09:28:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3
+      "id": "a_bf80d27e",
+      "title": "Japan's young, wealthy shoppers splurge as middle class tightens belts",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/japan-s-young-wealthy-shoppers-splurge-as-middle-class-tightens-belts",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_56662114",
-      "title": "Remember Gumtree? Time to change that password",
-      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
-      "url": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T11:33:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3
+      "id": "a_bf5da08f",
+      "title": "Korean Air absorbs Asiana to form Asia-Pacific aviation giant",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/business-deals/korean-air-absorbs-asiana-to-form-asia-pacific-aviation-giant",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_197bf7ab",
-      "title": "Travelodge checks in with customers after booking system breach",
-      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T10:15:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3
+      "id": "a_f424e292",
+      "title": "Vietnam moves up chip value chain with advanced packaging lab",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/vietnam-moves-up-chip-value-chain-with-advanced-packaging-lab",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_5d13ee2c",
-      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-      "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
-      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T10:14:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2967
+      "id": "a_e9d41a60",
+      "title": "Memory crunch erodes grip of Chinese smartphone brands in India",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/electronics/memory-crunch-erodes-grip-of-chinese-smartphone-brands-in-india",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_e9f2f719",
-      "title": "Security through obscurity is over: All software must now be open source",
-      "summary": "Until we adopt radical transparency, the security beatings will continue",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T08:32:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2967
+      "id": "a_67df70a9",
+      "title": "Trend Micro struggles to cash in on blitz of Japan cyberattacks",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/cybersecurity/trend-micro-struggles-to-cash-in-on-blitz-of-japan-cyberattacks",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
-      "id": "a_bd88a66a",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-16T14:10:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_f8a131fd",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a ",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-16T14:00:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_ac7d0f49",
-      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
-      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T11:45:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2883
-    },
-    {
-      "id": "a_7bc0c04d",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T00:27:41.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2883
+      "id": "a_b8a72b3f",
+      "title": "Early Anthropic investor bets on Japan as physical AI hub",
+      "summary": "",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
     },
     {
       "id": "a_152f9938",
@@ -574,7 +398,7 @@
       "url": "https://asia.nikkei.com/opinion/feudal-democracy-elite-bargains-still-define-southeast-asian-politics",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -585,7 +409,7 @@
       "url": "https://asia.nikkei.com/spotlight/comment/europe-helped-create-the-chinese-ev-monster-that-threatens-to-eat-its-car-market",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -596,18 +420,7 @@
       "url": "https://asia.nikkei.com/business/automobiles/honda-s-auto-segment-can-fund-its-own-investments-cfo",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.959Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_269a302c",
-      "title": "Come together, right now: Asia's fintech patchwork must unify",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/come-together-right-now-asia-s-fintech-patchwork-must-unify",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.352Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -618,7 +431,7 @@
       "url": "https://asia.nikkei.com/business/markets/equities/nidec-won-t-be-delisted-solely-over-lack-of-clean-audit-tokyo-bourse",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -629,7 +442,7 @@
       "url": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-jinping-revives-common-prosperity-slogan-feared-by-markets",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -640,7 +453,7 @@
       "url": "https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -651,7 +464,7 @@
       "url": "https://asia.nikkei.com/spotlight/immigration/chinese-chef-jacky-liang-s-killing-revives-anti-asian-violence-fears-in-us",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -662,7 +475,7 @@
       "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -673,7 +486,7 @@
       "url": "https://asia.nikkei.com/business/materials/canada-blocks-chinese-deal-for-argentina-lithium-mine-after-review",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -684,7 +497,7 @@
       "url": "https://asia.nikkei.com/economy/trade/china-s-unofficial-20-fold-hike-in-export-charges-slows-nepal-trade",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -695,7 +508,7 @@
       "url": "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -706,7 +519,7 @@
       "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -717,7 +530,18 @@
       "url": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.958Z",
+      "publishedDate": "2026-12-17T04:44:53.351Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_a07c1c1d",
+      "title": "Philippine Senate set to hand Sara Duterte impeachment verdict",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -728,7 +552,29 @@
       "url": "https://asia.nikkei.com/business/agriculture/marubeni-bets-on-seaweed-to-cut-90-of-methane-from-cow-burps",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-16T23:46:01.957Z",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_269a302c",
+      "title": "Come together, right now: Asia's fintech patchwork must unify",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/come-together-right-now-asia-s-fintech-patchwork-must-unify",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.350Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_c8116b9a",
+      "title": "China's CXMT to buy 3% stake in telecom supplier ZTE",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-17T04:44:53.349Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -777,26 +623,26 @@
       "relevanceScore": 0.2817
     },
     {
-      "id": "a_cab7b33f",
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T01:08:39.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.275
+      "id": "a_bd88a66a",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-16T14:10:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
     },
     {
-      "id": "a_f86a2825",
-      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-      "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T15:48:14.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2708
+      "id": "a_f8a131fd",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a ",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-16T14:00:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
     },
     {
       "id": "a_275917da",
@@ -810,105 +656,6 @@
       "relevanceScore": 0.27
     },
     {
-      "id": "a_abe3722d",
-      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-      "summary": "The play's the thing, wherein we'll catch the model thinking",
-      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T20:36:27.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2667
-    },
-    {
-      "id": "a_b2c9b0a",
-      "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
-      "summary": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
-      "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T06:29:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2667
-    },
-    {
-      "id": "a_80912354",
-      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
-      "summary": "Record-setting year for Redmond's security flaws",
-      "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-08T21:46:25.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2658
-    },
-    {
-      "id": "a_5065bd02",
-      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
-      "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-10T00:08:44.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2625
-    },
-    {
-      "id": "a_54a407d",
-      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-      "summary": "Crims put victim discovery on autopilot",
-      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T19:44:59.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2583
-    },
-    {
-      "id": "a_ee93bce3",
-      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
-      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T12:34:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2583
-    },
-    {
-      "id": "a_b1953062",
-      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive ",
-      "summary": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T09:35:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.255
-    },
-    {
-      "id": "a_a556f153",
-      "title": "Some RIPE Atlas location reports have been off the map for years",
-      "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times",
-      "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T06:13:40.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.255
-    },
-    {
-      "id": "a_4c4a497b",
-      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS  ",
-      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T19:31:02.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2542
-    },
-    {
       "id": "a_a72c2608",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
@@ -918,303 +665,6 @@
       "publishedDate": "2026-12-15T08:24:23.000Z",
       "sourcePriority": 1,
       "relevanceScore": 0.24
-    },
-    {
-      "id": "a_3507ec2d",
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T21:14:28.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2292
-    },
-    {
-      "id": "a_d8637d09",
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T14:01:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2292
-    },
-    {
-      "id": "a_81de010a",
-      "title": "GAIA-X needs a product, a price, and a support desk. Fast",
-      "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
-      "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T10:15:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2292
-    },
-    {
-      "id": "a_346c3df9",
-      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T21:58:23.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_f156de1c",
-      "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-      "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
-      "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T17:59:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_7a695ecd",
-      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
-      "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T17:33:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_2fdfbfc3",
-      "title": "Apple delays Watch features that overheard more than wearers bargained for",
-      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-      "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T15:46:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_e018abc7",
-      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-      "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T14:51:57.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_17dd0749",
-      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-      "summary": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T21:15:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_e9a30af",
-      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-      "summary": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T17:10:38.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_dfad96b5",
-      "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-      "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
-      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-14T16:34:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
-      "id": "a_6f8f76ea",
-      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
-      "summary": "No workaround is available, but a patch is",
-      "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-10T17:10:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2208
-    },
-    {
-      "id": "a_13d68f75",
-      "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-      "summary": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
-      "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-08T07:53:55.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2158
-    },
-    {
-      "id": "a_4b6ed4d",
-      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
-      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-08T01:44:54.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2158
-    },
-    {
-      "id": "a_c19c3693",
-      "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
-      "summary": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
-      "url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-10T02:21:12.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2125
-    },
-    {
-      "id": "a_4301280a",
-      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
-      "summary": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
-      "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T13:23:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1992
-    },
-    {
-      "id": "a_ce69b31d",
-      "title": "UK plans new powers to keep suspected hackers on a tight leash",
-      "summary": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
-      "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T12:01:23.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1992
-    },
-    {
-      "id": "a_ec0f16f9",
-      "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T06:17:35.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1992
-    },
-    {
-      "id": "a_8dcbf06b",
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-08T16:46:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1992
-    },
-    {
-      "id": "a_bc7cb905",
-      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
-      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-07T22:38:15.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1992
-    },
-    {
-      "id": "a_fb5c1803",
-      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-      "summary": "Thanks, AI",
-      "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T20:52:52.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1908
-    },
-    {
-      "id": "a_82e243e3",
-      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
-      "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T17:59:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1908
-    },
-    {
-      "id": "a_aa0d5f0e",
-      "title": "Google pays $75K bounty for executing code in feedback forms",
-      "summary": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
-      "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-07T20:03:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1908
-    },
-    {
-      "id": "a_3f5201eb",
-      "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-      "summary": "Repo slinger softens prompt language but leaves admins without an opt-out",
-      "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-11T17:56:49.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1875
-    },
-    {
-      "id": "a_89a3f954",
-      "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
-      "summary": "Make sure you don’t have your business accounts ping an individual employee",
-      "url": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-10T10:01:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1875
-    },
-    {
-      "id": "a_a4453ae1",
-      "title": "AI may have become dangerously radioactive, Microsoft president warns",
-      "summary": "Calls for government to take over research and cloudy rivals to vet users",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-09T01:55:55.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1575
-    },
-    {
-      "id": "a_7041739d",
-      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-      "summary": "Here's hoping you're in a kernel update-level holiday lull right about now",
-      "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-08T18:46:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.1575
     }
   ]
 }
