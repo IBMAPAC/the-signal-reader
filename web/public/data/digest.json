@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:37:30.096Z",
+  "generatedAt": "2026-12-19T03:57:25.900Z",
   "timeBudgetMinutes": {
     "daily": 10,
     "weekly": 45
@@ -7,26 +7,15 @@
   "total": 110,
   "articles": [
     {
-      "id": "a_9ca6b404",
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T22:21:04.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3667
-    },
-    {
-      "id": "a_5b4711e8",
-      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-18T14:27:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3525
+      "id": "a_26b74765",
+      "title": "Myanmar's mushrooming private schools face tighter regulations",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.36
     },
     {
       "id": "a_141f62ab",
@@ -35,7 +24,7 @@
       "url": "https://asia.nikkei.com/politics/defense/japan-shelves-nuclear-armed-us-vessel-exemptions-in-security-documents",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.3517
     },
@@ -46,7 +35,7 @@
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
       "sourcePriority": 2,
       "relevanceScore": 0.3517
     },
@@ -57,7 +46,7 @@
       "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
       "sourcePriority": 2,
       "relevanceScore": 0.3517
     },
@@ -68,20 +57,31 @@
       "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
     {
-      "id": "a_6cd536ee",
-      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
-      "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
-      "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+      "id": "a_5b4711e8",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "sourceName": "The Register - Security",
       "category": "Security",
-      "publishedDate": "2026-12-17T22:02:00.000Z",
+      "publishedDate": "2026-12-18T14:27:00.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.33
+    },
+    {
+      "id": "a_9ca6b404",
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-15T22:21:04.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.3292
     },
     {
       "id": "a_a6c3430e",
@@ -128,46 +128,13 @@
       "relevanceScore": 0.315
     },
     {
-      "id": "a_cbc95171",
-      "title": "Japan overhauls its defense strategy: 5 things to know",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_9a33f014",
-      "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_17b80f20",
-      "title": "Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry",
-      "summary": "",
-      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
       "id": "a_5dc675eb",
       "title": "'Time running out' as China bends Taiwan Strait status quo: think tank",
       "summary": "",
       "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -178,7 +145,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -189,7 +156,7 @@
       "url": "https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -200,7 +167,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/myanmar-military-s-fight-for-border-trade-puts-thailand-in-a-bind",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -211,7 +178,7 @@
       "url": "https://asia.nikkei.com/business/finance/thailand-s-cp-faces-additional-conditions-for-virtual-bank-license",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -222,7 +189,7 @@
       "url": "https://asia.nikkei.com/politics/defense/japan-civilian-control-faces-scrutiny-after-sdf-officer-s-death",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -233,7 +200,7 @@
       "url": "https://asia.nikkei.com/business/technology/japan-startup-uses-laser-to-keep-drone-flying-for-12-hours",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -244,7 +211,7 @@
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -255,7 +222,7 @@
       "url": "https://asia.nikkei.com/business/transportation/byd-loses-out-on-hong-kong-next-gen-smart-mass-transit-project",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -266,7 +233,7 @@
       "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-poised-to-impose-new-higher-tax-on-evs-and-hybrids",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -277,7 +244,7 @@
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -288,7 +255,7 @@
       "url": "https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -299,7 +266,7 @@
       "url": "https://asia.nikkei.com/business/aerospace-defense-industries/mitsubishi-heavy-open-to-building-nuclear-subs-if-japan-asks",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -310,73 +277,7 @@
       "url": "https://asia.nikkei.com/business/automobiles/why-byd-chose-a-hybrid-pickup-for-its-1st-malaysia-assembled-vehicle",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_bf5da08f",
-      "title": "Korean Air absorbs Asiana to form Asia-Pacific aviation giant",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/business-deals/korean-air-absorbs-asiana-to-form-asia-pacific-aviation-giant",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_f424e292",
-      "title": "Vietnam moves up chip value chain with advanced packaging lab",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/vietnam-moves-up-chip-value-chain-with-advanced-packaging-lab",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_75098927",
-      "title": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_f28ce521",
-      "title": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_d6ab2ae3",
-      "title": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_75d0db8a",
-      "title": "Japan to boost offshore wind power with financial support",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -387,53 +288,108 @@
       "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_6bb05c7c",
-      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-      "summary": "SPONSORED EXPLAINER: More threats, unified protection",
-      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "id": "a_cbc95171",
+      "title": "Japan overhauls its defense strategy: 5 things to know",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_9a33f014",
+      "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_17b80f20",
+      "title": "Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry",
+      "summary": "",
+      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_8b2175c5",
+      "title": "Trump hints at possible meeting with North Korea's Kim next year",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_75098927",
+      "title": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_f28ce521",
+      "title": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_d6ab2ae3",
+      "title": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_75d0db8a",
+      "title": "Japan to boost offshore wind power with financial support",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_6cd536ee",
+      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+      "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+      "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
       "sourceName": "The Register - Security",
       "category": "Security",
-      "publishedDate": "2026-12-18T00:01:00.000Z",
+      "publishedDate": "2026-12-17T22:02:00.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.2967
-    },
-    {
-      "id": "a_7cced257",
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-18T13:10:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_59890d13",
-      "title": "Why people aren’t always onboard with longevity research",
-      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films an",
-      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-18T10:00:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_ae0f1623",
-      "title": "The shocking methane math of the data center boom",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources t",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-18T10:00:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
+      "relevanceScore": 0.3
     },
     {
       "id": "a_8a715292",
@@ -443,17 +399,6 @@
       "sourceName": "The Register - Security",
       "category": "Security",
       "publishedDate": "2026-12-17T17:35:00.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2917
-    },
-    {
-      "id": "a_31ff2696",
-      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
-      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-16T03:50:45.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.2917
     },
@@ -480,211 +425,13 @@
       "relevanceScore": 0.2883
     },
     {
-      "id": "a_2f7d2263",
-      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-      "summary": "CVE-2026-131524 allows attackers to get root and run rampant",
-      "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-17T23:32:20.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2883
-    },
-    {
-      "id": "a_98e255ab",
-      "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
-      "summary": "",
-      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_9aa0369b",
-      "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_6230ac84",
-      "title": "Eurasia moves to center of US strategic competition with China",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_8fe6abb5",
-      "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_d91e223e",
-      "title": "Pakistan signals J-35 buy from China to gain stealth capability",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_b5b05673",
-      "title": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/automobiles/us-set-to-wall-off-market-from-chinese-cars-as-analysts-warn-of-pitfalls",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_4dadc724",
-      "title": "Through the Lens: The Year in Asia, January to June",
-      "summary": "",
-      "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-january-to-june2",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_7c2ec7ae",
-      "title": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_b59bc9a6",
-      "title": "China widens fight against auto price wars as margins erode",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_1e8ae3d",
-      "title": "US eyes new chip-tracking rules within weeks, Lutnick says",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_59d9814b",
-      "title": "The yuan is chasing borrowers; the yen kept its investors",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_cc303f47",
-      "title": "Olympus to exit Iran as turmoil hampers medical device business",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/iran-tensions/olympus-to-exit-iran-as-turmoil-hampers-medical-device-business",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_ffcdeca0",
-      "title": "Philippine Senate convicts Sara Duterte, removes her from office",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_6099b310",
-      "title": "China's annual growth to slow to 2.4% in 2040: report",
-      "summary": "",
-      "url": "https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_201bed45",
-      "title": "Tech's AI roller coaster set to ride into '27",
-      "summary": "",
-      "url": "https://asia.nikkei.com/techasia/tech-s-ai-roller-coaster-set-to-ride-into-27",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_522cbd3d",
-      "title": "Columbia-Nikkei journalism scholarship awarded to Thisanka Siripala",
-      "summary": "",
-      "url": "https://asia.nikkei.com/announcements/columbia-nikkei-journalism-scholarship-awarded-to-thisanka-siripala",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_681978a5",
-      "title": "Energy giants greenlight $14bn Papua New Guinea LNG project",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
       "id": "a_c40178e2",
       "title": "Huawei IP chief expects rapid growth in its AI data center patents",
       "summary": "",
       "url": "https://asia.nikkei.com/editor-s-picks/interview/huawei-ip-chief-expects-rapid-growth-in-its-ai-data-center-patents",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.294Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -695,18 +442,205 @@
       "url": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.583Z",
+      "publishedDate": "2026-12-19T03:57:25.294Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
     {
-      "id": "a_727539f6",
-      "title": "Honda's young new CEO says bosses own mistakes. Now he's the boss",
+      "id": "a_d91e223e",
+      "title": "Pakistan signals J-35 buy from China to gain stealth capability",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-now-he-s-the-boss",
+      "url": "https://asia.nikkei.com/business/aerospace-defense-industries/pakistan-signals-j-35-buy-from-china-to-gain-stealth-capability",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_b5b05673",
+      "title": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/automobiles/us-set-to-wall-off-market-from-chinese-cars-as-analysts-warn-of-pitfalls",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_4dadc724",
+      "title": "Through the Lens: The Year in Asia, January to June",
+      "summary": "",
+      "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-january-to-june2",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_7c2ec7ae",
+      "title": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_b59bc9a6",
+      "title": "China widens fight against auto price wars as margins erode",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_1e8ae3d",
+      "title": "US eyes new chip-tracking rules within weeks, Lutnick says",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_59d9814b",
+      "title": "The yuan is chasing borrowers; the yen kept its investors",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_cc303f47",
+      "title": "Olympus to exit Iran as turmoil hampers medical device business",
+      "summary": "",
+      "url": "https://asia.nikkei.com/spotlight/iran-tensions/olympus-to-exit-iran-as-turmoil-hampers-medical-device-business",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_ffcdeca0",
+      "title": "Philippine Senate convicts Sara Duterte, removes her from office",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_6099b310",
+      "title": "China's annual growth to slow to 2.4% in 2040: report",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_201bed45",
+      "title": "Tech's AI roller coaster set to ride into '27",
+      "summary": "",
+      "url": "https://asia.nikkei.com/techasia/tech-s-ai-roller-coaster-set-to-ride-into-27",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_522cbd3d",
+      "title": "Columbia-Nikkei journalism scholarship awarded to Thisanka Siripala",
+      "summary": "",
+      "url": "https://asia.nikkei.com/announcements/columbia-nikkei-journalism-scholarship-awarded-to-thisanka-siripala",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_681978a5",
+      "title": "Energy giants greenlight $14bn Papua New Guinea LNG project",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.293Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_98e255ab",
+      "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_9aa0369b",
+      "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_6230ac84",
+      "title": "Eurasia moves to center of US strategic competition with China",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_8fe6abb5",
+      "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.292Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_74b61c20",
+      "title": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -717,7 +651,7 @@
       "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -728,20 +662,53 @@
       "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-18T21:37:29.582Z",
+      "publishedDate": "2026-12-19T03:57:25.291Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
     {
-      "id": "a_f53c4add",
-      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "id": "a_7cced257",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-18T13:10:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
+    },
+    {
+      "id": "a_59890d13",
+      "title": "Why people aren’t always on board with longevity research",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films an",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-18T10:00:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
+    },
+    {
+      "id": "a_ae0f1623",
+      "title": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources t",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-18T10:00:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
+    },
+    {
+      "id": "a_6bb05c7c",
+      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
       "sourceName": "The Register - Security",
       "category": "Security",
-      "publishedDate": "2026-12-18T11:45:00.000Z",
+      "publishedDate": "2026-12-18T00:01:00.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.2775
+      "relevanceScore": 0.2667
     },
     {
       "id": "a_5d13ee2c",
@@ -799,6 +766,17 @@
       "relevanceScore": 0.2625
     },
     {
+      "id": "a_2f7d2263",
+      "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+      "summary": "CVE-2026-131524 allows attackers to get root and run rampant",
+      "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-17T23:32:20.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.2583
+    },
+    {
       "id": "a_c53fca32",
       "title": "Kids' card details caught up in HyperJar payment processor breach",
       "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
@@ -821,37 +799,26 @@
       "relevanceScore": 0.2583
     },
     {
-      "id": "a_7bc0c04d",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "id": "a_f53c4add",
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "summary": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
       "sourceName": "The Register - Security",
       "category": "Security",
-      "publishedDate": "2026-12-16T00:27:41.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2583
-    },
-    {
-      "id": "a_689268ba",
-      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-      "summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
-      "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-18T01:00:00.000Z",
+      "publishedDate": "2026-12-18T11:45:00.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.255
     },
     {
-      "id": "a_d4f63f02",
-      "title": "Inception joins the ARTEX hacking party",
-      "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "id": "a_31ff2696",
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+      "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
       "sourceName": "The Register - Security",
       "category": "Security",
-      "publishedDate": "2026-12-17T22:28:50.000Z",
+      "publishedDate": "2026-12-16T03:50:45.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.255
+      "relevanceScore": 0.2542
     },
     {
       "id": "a_f86a2825",
@@ -964,6 +931,28 @@
       "relevanceScore": 0.2292
     },
     {
+      "id": "a_689268ba",
+      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "summary": "SPONSORED EXPLAINER: Closing the dual exposure window",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-18T01:00:00.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.225
+    },
+    {
+      "id": "a_d4f63f02",
+      "title": "Inception joins the ARTEX hacking party",
+      "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-17T22:28:50.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.225
+    },
+    {
       "id": "a_afd49879",
       "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
       "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
@@ -1063,17 +1052,6 @@
       "relevanceScore": 0.225
     },
     {
-      "id": "a_346c3df9",
-      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T21:58:23.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.225
-    },
-    {
       "id": "a_4c4a497b",
       "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS  ",
       "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
@@ -1083,6 +1061,17 @@
       "publishedDate": "2026-12-11T19:31:02.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.2242
+    },
+    {
+      "id": "a_7bc0c04d",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "summary": "Meet 'dynamic weird machine programming'",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-16T00:27:41.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.2208
     },
     {
       "id": "a_54a407d",
@@ -1127,6 +1116,17 @@
       "publishedDate": "2026-12-11T14:01:00.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.1992
+    },
+    {
+      "id": "a_346c3df9",
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-15T21:58:23.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.1875
     },
     {
       "id": "a_f156de1c",
