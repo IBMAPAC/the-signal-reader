@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:31:07.403Z",
+  "generatedAt": "2026-12-22T22:45:22.087Z",
   "timeBudgetMinutes": {
     "daily": 10,
     "weekly": 45
@@ -7,13 +7,35 @@
   "total": 110,
   "articles": [
     {
+      "id": "a_b7717681",
+      "title": "Japan weighs easing firewall regulations on bank, securities operations",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.385
+    },
+    {
       "id": "a_2dd7ce21",
       "title": "Vietnam's $16bn airport's opening faces delay until October 2027",
       "summary": "",
       "url": "https://asia.nikkei.com/business/transportation/vietnam-s-16bn-airport-s-opening-faces-delay-until-october-2027",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.3517
+    },
+    {
+      "id": "a_fbc1cb18",
+      "title": "Japan's new security policy aims to sustain society through long crisis",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.3517
     },
@@ -35,7 +57,7 @@
       "url": "https://asia.nikkei.com/business/markets/property/japan-s-marubeni-to-launch-real-estate-fund-in-india",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
@@ -46,108 +68,20 @@
       "url": "https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.335
     },
     {
-      "id": "a_9ca6b404",
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T22:21:04.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.3292
-    },
-    {
-      "id": "a_6edc0475",
-      "title": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
+      "id": "a_ed75aed5",
+      "title": "Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs",
       "summary": "",
-      "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
+      "url": "https://asia.nikkei.com/business/markets/property/hong-kong-activist-investor-oasis-makes-simultaneous-bids-for-3-japan-reits",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_6a8e2c17",
-      "title": "India's healthcare investment boom faces profitability test",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_6d8d9097",
-      "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_ac1016c8",
-      "title": "The kingmaker, the upstart and Japan's first female leader",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_6df254bd",
-      "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_d21c6688",
-      "title": "Taiwan's diplomatic scene bustles despite international exclusion",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_3a3bd99d",
-      "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
-    },
-    {
-      "id": "a_faaee425",
-      "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.31
+      "relevanceScore": 0.335
     },
     {
       "id": "a_b7a2caac",
@@ -156,7 +90,7 @@
       "url": "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -167,7 +101,7 @@
       "url": "https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -178,7 +112,7 @@
       "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -189,7 +123,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-business-leaders-meet-with-china-vice-premier-in-beijing",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -200,7 +134,7 @@
       "url": "https://asia.nikkei.com/business/finance/jpmorgan-to-open-blockchain-payment-platform-to-japanese-banks",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -211,7 +145,7 @@
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -222,7 +156,7 @@
       "url": "https://asia.nikkei.com/politics/anwar-s-key-ally-bn-pulls-out-of-malaysia-s-ruling-coalition",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -233,7 +167,7 @@
       "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -244,7 +178,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/chinese-chip-players-seek-japan-expansion-despite-risks-on-both-sides",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -255,95 +189,106 @@
       "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_c9e8b2dd",
-      "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+      "id": "a_6edc0475",
+      "title": "Philippines' Marcos picks Sotto as vice president after Duterte ouster",
       "summary": "",
-      "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business",
+      "url": "https://asia.nikkei.com/politics/philippines-marcos-picks-sotto-as-vice-president-after-duterte-ouster",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_53790fa0",
-      "title": "Vietnam's Volvo distributor acquires Google search rival Coc Coc",
+      "id": "a_6a8e2c17",
+      "title": "India's healthcare investment boom faces profitability test",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc",
+      "url": "https://asia.nikkei.com/business/health-care/india-s-healthcare-investment-boom-faces-profitability-test",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_a7870d8b",
-      "title": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade",
+      "id": "a_6d8d9097",
+      "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
       "summary": "",
-      "url": "https://asia.nikkei.com/politics/beijing-and-hong-kong-turn-to-pivotal-2027-as-xi-gives-lee-passing-grade",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_e3fdcd2b",
-      "title": "Malaysia's Anwar faces tougher path to 2nd term after ally's exit",
+      "id": "a_ac1016c8",
+      "title": "The kingmaker, the upstart and Japan's first female leader",
       "summary": "",
-      "url": "https://asia.nikkei.com/politics/malaysia-s-anwar-faces-tougher-path-to-2nd-term-after-ally-s-exit",
+      "url": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_94554c6e",
-      "title": "Bank of Korea staff cry foul over proposed move out of Seoul",
+      "id": "a_c0fb7df5",
+      "title": "Pokemon's battle in India: 'Gotta catch' more than just superfans",
       "summary": "",
-      "url": "https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul",
+      "url": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_27bf43a2",
-      "title": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
+      "id": "a_8f6d6a43",
+      "title": "7-Eleven's Japanese owner bets big on North American turnaround",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
+      "url": "https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_4d5c75e5",
-      "title": "Japan defense chief told of suspected foul play in SDF death, emails show",
+      "id": "a_91f7c438",
+      "title": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
       "summary": "",
-      "url": "https://asia.nikkei.com/politics/defense/japan-defense-chief-told-of-suspected-foul-play-in-sdf-death-emails-show",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
     {
-      "id": "a_ce461c80",
-      "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
+      "id": "a_abea7f03",
+      "title": "South Korean shipbuilders HD Hyundai, Hanwha chase US military deals",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force",
+      "url": "https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_e7ea4ff7",
+      "title": "Palau president supports Japan defense buildup as 'peace through strength'",
+      "summary": "",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/palau-president-supports-japan-defense-buildup-as-peace-through-strength",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
     },
@@ -354,9 +299,119 @@
       "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.593Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.31
+    },
+    {
+      "id": "a_c9e8b2dd",
+      "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+      "summary": "",
+      "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_53790fa0",
+      "title": "Vietnam's Volvo distributor acquires Google search rival Coc Coc",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_a7870d8b",
+      "title": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/beijing-and-hong-kong-turn-to-pivotal-2027-as-xi-gives-lee-passing-grade",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_e3fdcd2b",
+      "title": "Malaysia's Anwar faces tougher path to 2nd term after ally's exit",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/malaysia-s-anwar-faces-tougher-path-to-2nd-term-after-ally-s-exit",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_94554c6e",
+      "title": "Bank of Korea staff cry foul over proposed move out of Seoul",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_27bf43a2",
+      "title": "Thailand energy major Banpu aims to meet solar demand from industrial parks",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_4d5c75e5",
+      "title": "Japan defense chief told of suspected foul play in SDF death, emails show",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/defense/japan-defense-chief-told-of-suspected-foul-play-in-sdf-death-emails-show",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_ce461c80",
+      "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_6854e470",
+      "title": "LG, SK vie to lead South Korea's homegrown AI effort",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.591Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.31
+    },
+    {
+      "id": "a_9ca6b404",
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-15T22:21:04.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.2992
     },
     {
       "id": "a_a6c3430e",
@@ -381,39 +436,6 @@
       "relevanceScore": 0.2925
     },
     {
-      "id": "a_cc2ee09e",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-22T10:00:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_23c18f3b",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "sourceName": "MIT Technology Review",
-      "category": "AI",
-      "publishedDate": "2026-12-22T10:00:00.000Z",
-      "sourcePriority": 1,
-      "relevanceScore": 0.2925
-    },
-    {
-      "id": "a_4a7f015f",
-      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-      "summary": "The model is the problem and the solution",
-      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-21T21:18:51.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2883
-    },
-    {
       "id": "a_b45b7b35",
       "title": "Critical Fortinet authentication bypass flaw under attack",
       "summary": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
@@ -425,101 +447,13 @@
       "relevanceScore": 0.2875
     },
     {
-      "id": "a_76206962",
-      "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_f804ffb8",
-      "title": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
-      "summary": "",
-      "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_e3a4baaf",
-      "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_3d1549d",
-      "title": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-      "summary": "",
-      "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_b417b713",
-      "title": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-      "summary": "",
-      "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_11164e07",
-      "title": "A slow cruise up the Mekong through Laos",
-      "summary": "",
-      "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_58df8bfe",
-      "title": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
-      "id": "a_ee16a276",
-      "title": "Bali must put limits on its tourism boom",
-      "summary": "",
-      "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom",
-      "sourceName": "Nikkei Asia",
-      "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.596Z",
-      "sourcePriority": 2,
-      "relevanceScore": 0.285
-    },
-    {
       "id": "a_f0bcf578",
       "title": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
       "summary": "",
       "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -530,7 +464,7 @@
       "url": "https://asia.nikkei.com/business/automobiles/toyota-boosts-employee-stock-purchase-incentives-tenfold",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -541,7 +475,7 @@
       "url": "https://asia.nikkei.com/business/markets/property/condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -552,7 +486,7 @@
       "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -563,7 +497,7 @@
       "url": "https://asia.nikkei.com/business/softbank/sb-energy-offers-ohio-neighbors-payments-for-silence-on-giant-data-center",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -574,7 +508,7 @@
       "url": "https://asia.nikkei.com/business/transportation/shanghai-ride-hailing-clampdown-puts-gig-economy-in-spotlight",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -585,7 +519,40 @@
       "url": "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.595Z",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_76206962",
+      "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.593Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_4b39bbb1",
+      "title": "Bank of Israel governor urges new PM to mend ties with trade partners",
+      "summary": "",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/bank-of-israel-governor-urges-new-pm-to-mend-ties-with-trade-partners",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
+      "sourcePriority": 2,
+      "relevanceScore": 0.285
+    },
+    {
+      "id": "a_3d769ca6",
+      "title": "Honda's GM projects wind down as need for new alliances grows",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/automobiles/honda-s-gm-projects-wind-down-as-need-for-new-alliances-grows",
+      "sourceName": "Nikkei Asia",
+      "category": "APAC",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -596,7 +563,7 @@
       "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -607,7 +574,7 @@
       "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -618,7 +585,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-chip-crackdown-tests-china-trade-truce-ahead-of-jan.-10-deadline",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -629,7 +596,7 @@
       "url": "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -640,7 +607,7 @@
       "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china",
       "sourceName": "Nikkei Asia",
       "category": "APAC",
-      "publishedDate": "2026-12-22T13:31:06.594Z",
+      "publishedDate": "2026-12-22T22:45:21.592Z",
       "sourcePriority": 2,
       "relevanceScore": 0.285
     },
@@ -656,13 +623,24 @@
       "relevanceScore": 0.2775
     },
     {
-      "id": "a_9a0bb730",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseas",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "id": "a_cc2ee09e",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "sourceName": "MIT Technology Review",
       "category": "AI",
-      "publishedDate": "2026-12-21T19:26:41.000Z",
+      "publishedDate": "2026-12-22T10:00:00.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.27
+    },
+    {
+      "id": "a_23c18f3b",
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-22T10:00:00.000Z",
       "sourcePriority": 1,
       "relevanceScore": 0.27
     },
@@ -687,6 +665,17 @@
       "publishedDate": "2026-12-17T22:02:00.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.2625
+    },
+    {
+      "id": "a_4a7f015f",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "summary": "The model is the problem and the solution",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-21T21:18:51.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.2583
     },
     {
       "id": "a_124b156",
@@ -720,6 +709,17 @@
       "publishedDate": "2026-12-16T03:50:45.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.2542
+    },
+    {
+      "id": "a_9a0bb730",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseas",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "sourceName": "MIT Technology Review",
+      "category": "AI",
+      "publishedDate": "2026-12-21T19:26:41.000Z",
+      "sourcePriority": 1,
+      "relevanceScore": 0.24
     },
     {
       "id": "a_e0aef711",
@@ -887,17 +887,6 @@
       "relevanceScore": 0.2208
     },
     {
-      "id": "a_54a407d",
-      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-      "summary": "Crims put victim discovery on autopilot",
-      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-      "sourceName": "The Register - Security",
-      "category": "Security",
-      "publishedDate": "2026-12-15T19:44:59.000Z",
-      "sourcePriority": 3,
-      "relevanceScore": 0.2208
-    },
-    {
       "id": "a_cab7b33f",
       "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
       "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
@@ -973,6 +962,17 @@
       "publishedDate": "2026-12-14T06:29:00.000Z",
       "sourcePriority": 3,
       "relevanceScore": 0.1992
+    },
+    {
+      "id": "a_54a407d",
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "summary": "Crims put victim discovery on autopilot",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "sourceName": "The Register - Security",
+      "category": "Security",
+      "publishedDate": "2026-12-15T19:44:59.000Z",
+      "sourcePriority": 3,
+      "relevanceScore": 0.1908
     },
     {
       "id": "a_ee93bce3",
@@ -1137,7 +1137,7 @@
       "category": "Security",
       "publishedDate": "2026-12-15T21:58:23.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.1875
+      "relevanceScore": 0.1575
     },
     {
       "id": "a_f156de1c",
@@ -1148,7 +1148,7 @@
       "category": "Security",
       "publishedDate": "2026-12-15T17:59:00.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.1875
+      "relevanceScore": 0.1575
     },
     {
       "id": "a_7a695ecd",
@@ -1159,7 +1159,7 @@
       "category": "Security",
       "publishedDate": "2026-12-15T17:33:00.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.1875
+      "relevanceScore": 0.1575
     },
     {
       "id": "a_2fdfbfc3",
@@ -1170,7 +1170,7 @@
       "category": "Security",
       "publishedDate": "2026-12-15T15:46:00.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.1875
+      "relevanceScore": 0.1575
     },
     {
       "id": "a_e018abc7",
@@ -1181,7 +1181,7 @@
       "category": "Security",
       "publishedDate": "2026-12-15T14:51:57.000Z",
       "sourcePriority": 3,
-      "relevanceScore": 0.1875
+      "relevanceScore": 0.1575
     },
     {
       "id": "a_17dd0749",
